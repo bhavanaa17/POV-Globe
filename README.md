@@ -6,7 +6,7 @@ This project is intended for the YWYS program at Hack Club, Voyage. A POV (Persi
 
 
 
-Parts (will organize a BOM later):
+# Parts (will organize a BOM later):
 
 
 Adafruit DotStar Digital LED Strip - White 144 LED/m - 0.5 Meter - WHITE
@@ -25,7 +25,7 @@ https://www.aliexpress.us/item/3256804287635780.html?src=google&snps=y&src=googl
 
 
 
-Logic: 
+# Logic: 
 • 1000µF Electrolytic Capacitor (rated 6.3V, 10V, or 16V) wired across the LED strip's 5V and GND
 
 •  A3144 Hall Effect Sensor + 10kΩ Resistor (required as a pull-up resistor on the A3144 signal pin).
@@ -34,7 +34,7 @@ Logic:
 
 
 
-Motor: 
+# Motor: 
 
 • Motor: 5V Brushless DC (BLDC) Motor (rated around 900–1,500 RPM under load) OR a High-Torque Brushed DC Motor (e.g., 6V–12V geared/high-torque motor) paired with a PWM Motor Speed Controller.
 
