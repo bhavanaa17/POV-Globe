@@ -27,15 +27,22 @@ https://www.aliexpress.us/item/3256804287635780.html?src=google&snps=y&src=googl
 
 Logic: 
 • 1000µF Electrolytic Capacitor (rated 6.3V, 10V, or 16V) wired across the LED strip's 5V and GND
+
 •  A3144 Hall Effect Sensor + 10kΩ Resistor (required as a pull-up resistor on the A3144 signal pin).
+
 • Through-Hole Slip Ring: 2-Wire (or 4-Wire) Capsule/Through-Hole Slip Ring rated for at least 5A (if using a 4-wire rated at 2A per wire, you can double up the wires—two for 5V, two for GND—to safely handle 4A+).
 
 
 
 Motor: 
+
 • Motor: 5V Brushless DC (BLDC) Motor (rated around 900–1,500 RPM under load) OR a High-Torque Brushed DC Motor (e.g., 6V–12V geared/high-torque motor) paired with a PWM Motor Speed Controller.
-	• Note on BLDC motors: If you use a bare 3-phase BLDC motor, you will also need an ESC (Electronic Speed Controller) and a Servo Tester (or potentiometer) to set the speed. If it's an integrated 5V BLDC with a built-in driver (like a fan/pump motor), you just supply power and a PWM signal.
+
+• Note on BLDC motors: If you use a bare 3-phase BLDC motor, you will also need an ESC (Electronic Speed Controller) and a Servo Tester (or potentiometer) to set the speed. If it's an integrated 5V BLDC with a built-in driver (like a fan/pump motor), you just supply power and a PWM signal.
+	
 • Motor Battery: LiPo Battery Pack (e.g., a 2S 7.4V LiPo or 1S 3.7V LiPo depending on your exact motor's voltage rating) + Compatible LiPo Charger.
+
 • Motor Power Switch: Toggle or Rocker Switch (rated for at least 5A) to safely turn the spinning motor on and off.
+
 • Timing Trigger: Small Neodymium Magnet (glued to the stationary base so the spinning Hall Effect sensor passes within 2–3mm of it once per rotation)
 
